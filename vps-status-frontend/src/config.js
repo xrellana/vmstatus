@@ -1,3 +1,5 @@
+// SUPERSEDED: Config loading is now handled by src/composables/useConfig.js
+// This file is no longer imported. Safe to delete.
 // Configuration file for the frontend application
 // Loads configuration from /config.json at runtime
 

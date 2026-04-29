@@ -5,11 +5,12 @@ import vue from '@vitejs/plugin-vue'
 import vueDevTools from 'vite-plugin-vue-devtools'
 import tailwindcss from '@tailwindcss/vite'
 
-// https://vite.dev/config/
+const isDev = process.env.NODE_ENV !== 'production'
+
 export default defineConfig({
   plugins: [
     vue(),
-    vueDevTools(),
+    ...(isDev ? [vueDevTools()] : []),
     tailwindcss(),
   ],
   resolve: {
